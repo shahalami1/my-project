@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Car Battery — batteries fitted today</title>
+  <meta name="description" content="Find the battery that fits your car, see the price, and book a fitting. Old battery recycled free.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#finder">Skip to battery finder</a>
+
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <p class="brand">New Car Battery</p>
+      <a class="bar-phone" href="tel:+15550100123">(555) 010-0123</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Car won’t start? We fit a new battery today.</h1>
+          <p class="lede">Tell us your car and we’ll show you the battery that fits and what it costs. The price includes fitting and recycling your old one.</p>
+          <ul class="facts">
+            <li>Free battery and charging test</li>
+            <li>Fitted in about 20 minutes</li>
+            <li>Up to 4-year warranty</li>
+          </ul>
+        </div>
+
+        <div class="battery" id="finder">
+          <div class="terminals" aria-hidden="true">
+            <span class="terminal pos">+</span>
+            <span class="terminal neg">−</span>
+          </div>
+          <div class="casing">
+            <form class="finder" aria-labelledby="finder-title" onsubmit="return false">
+              <h2 id="finder-title">Find your battery</h2>
+              <label>Make<select id="make"></select></label>
+              <label>Model<select id="model"></select></label>
+              <label>Year<select id="year"></select></label>
+            </form>
+            <div id="result" class="result" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="prices" aria-labelledby="prices-title">
+      <div class="wrap">
+        <h2 id="prices-title">Prices</h2>
+        <p class="section-note">Every price includes fitting, a system check, and recycling your old battery.</p>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr><th scope="col">Group size</th><th scope="col">Type</th><th scope="col">Cold cranking amps</th><th scope="col">Warranty</th><th scope="col" class="num">Fitted price</th></tr>
+            </thead>
+            <tbody id="price-rows"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps" aria-labelledby="steps-title">
+      <div class="wrap">
+        <h2 id="steps-title">How fitting works</h2>
+        <ol class="step-list">
+          <li><h3>Call or drop in</h3><p>Tell us your car. No appointment needed on weekdays.</p></li>
+          <li><h3>We test first</h3><p>Sometimes it’s the alternator, not the battery. We check before you pay for anything.</p></li>
+          <li><h3>Fit and recycle</h3><p>We fit the new battery, reset your car’s settings, and take the old one away.</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div>
+        <p class="brand">New Car Battery</p>
+        <p>123 Main Street, Your Town</p>
+      </div>
+      <div>
+        <p>Mon–Fri 8am–6pm<br>Sat 9am–2pm</p>
+      </div>
+      <div>
+        <a href="tel:+15550100123">(555) 010-0123</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
