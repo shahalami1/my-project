@@ -45,7 +45,7 @@ a { color: inherit; }
 .logo { display: block; height: 76px; width: auto; }
 .bar-inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: .6rem; }
 .brand { font-weight: 800; font-stretch: 118%; letter-spacing: -.01em; font-size: var(--step-1); }
-.bar-right { display: flex; align-items: center; gap: 1rem; }
+.bar-right { display: flex; align-items: center; gap: 1.5rem; }
 .bar-hours { color: var(--mute); font-size: .9375rem; }
 .bar-phone {
   font-weight: 800; text-decoration: none; color: var(--white);
