@@ -3,75 +3,59 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>New Car Battery — mobile car battery replacement, Brisbane &amp; Gold Coast</title>
-  <meta name="description" content="24/7 mobile car battery replacement in Brisbane, Gold Coast, Logan, Ipswich and Redlands. We come to you, from $199 fitted, no call-out fee. 0422 771 992.">
+  <title>New Car Battery — 24/7 mobile car battery replacement, Brisbane &amp; Gold Coast</title>
+  <meta name="description" content="Car won't start? Call 0422 771 992. 24/7 mobile car battery replacement in Brisbane, Gold Coast, Logan, Ipswich and Redlands. From $199 fitted, no call-out fee.">
+  <meta name="theme-color" content="#0a1f36">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="img/icon.png">
   <link rel="apple-touch-icon" href="img/icon.png">
 </head>
 <body>
-  <a class="skip" href="#finder">Skip to prices</a>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="bar">
-    <div class="wrap bar-inner">
-      <a href="./" class="logo-link"><img class="logo" src="img/logo.png" srcset="img/logo-sm.png 440w, img/logo.png 880w" sizes="(max-width: 560px) 200px, 290px" width="880" height="237" alt="New Car Battery"></a>
-      <p class="bar-right"><span class="bar-hours">Open 24/7</span> <a class="bar-phone" href="tel:+61422771992">0422 771 992</a></p>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a href="./"><img class="logo" src="img/logo.png" srcset="img/logo-sm.png 440w, img/logo.png 880w" sizes="(max-width: 600px) 160px, 240px" width="880" height="237" alt="New Car Battery"></a>
+      <p class="open"><span class="dot" aria-hidden="true"></span> <span>Open now, 24/7</span></p>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <h1>Flat battery? We come to you, day or night.</h1>
-          <p class="lede">We test your battery at home, at work or on the roadside, and fit a new one on the spot. Brisbane, Gold Coast, Logan, Ipswich and the Redlands.</p>
-          <ul class="facts">
-            <li>Typically with you in 30–60 minutes</li>
-            <li>No call-out fee, pay after it’s fitted</li>
-            <li>24-month warranty on private cars</li>
-          </ul>
-          <p class="rating">Rated 5.0 from 95+ Google reviews</p>
-        </div>
-
-        <div class="battery" id="finder">
-          <div class="terminals" aria-hidden="true">
-            <span class="terminal neg">−</span>
-            <span class="terminal pos">+</span>
-          </div>
-          <div class="casing">
-            <fieldset class="finder">
-              <legend>What do you drive?</legend>
-              <div id="choices" class="choices"></div>
-            </fieldset>
-            <div id="result" class="result" aria-live="polite"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="prices" aria-labelledby="prices-title">
       <div class="wrap">
-        <h2 id="prices-title">Prices</h2>
-        <p class="section-note">Fitted at your location. Every price includes a battery and charging-system test, fitting, and taking your old battery away for recycling. Not sure which you need? Call with your make, model and year and we’ll tell you the exact battery and price before we come.</p>
-        <div class="table-scroll">
-          <table>
-            <thead>
-              <tr><th scope="col">Battery</th><th scope="col">For</th><th scope="col" class="num">Fitted, from</th></tr>
-            </thead>
-            <tbody id="price-rows"></tbody>
-          </table>
+        <p class="kicker">Car won’t start? Call us now</p>
+        <a class="phone" href="tel:+61422771992" aria-label="Call 0422 771 992">0422 771 992</a>
+        <div class="hero-actions">
+          <a class="btn btn-red" href="tel:+61422771992">Call now</a>
+          <a class="btn btn-line" href="sms:+61422771992">Send a text</a>
         </div>
-        <p class="fine">No call-out fee for battery replacements. If testing shows the battery isn’t the problem and you decide not to go ahead, a $150 call-out charge applies. Pay by cash, debit or credit card.</p>
+        <p class="hero-sub">A technician comes to your home, work or roadside anywhere in Brisbane, Gold Coast, Logan, Ipswich and the Redlands, tests your battery and fits a new one on the spot.</p>
+
+        <dl class="facts">
+          <div><dt>30–60 min</dt><dd>Typical arrival, day or night</dd></div>
+          <div><dt>From $199</dt><dd>Fitted, no call-out fee</dd></div>
+          <div><dt>24 months</dt><dd>Warranty on private cars</dd></div>
+        </dl>
       </div>
     </section>
 
-    <section class="steps" aria-labelledby="steps-title">
+    <section class="block" aria-labelledby="prices-title">
+      <div class="wrap">
+        <h2 id="prices-title">Fitted prices</h2>
+        <p class="lead">Starting prices, fitted where your car is. Each one includes a battery and charging-system test, fitting, and taking your old battery for recycling.</p>
+        <ul class="prices" id="prices"></ul>
+        <p class="note">Not sure which you need? Call with your make, model and year and we’ll tell you the exact battery and price before we come.</p>
+        <p class="fine">No call-out fee for battery replacements. If testing shows the battery isn’t the problem and you decide not to go ahead, a $150 call-out charge applies. Pay by cash, debit or credit card once it’s fitted and tested.</p>
+      </div>
+    </section>
+
+    <section class="block block-alt" aria-labelledby="steps-title">
       <div class="wrap">
         <h2 id="steps-title">How it works</h2>
-        <ol class="step-list">
+        <ol class="steps">
           <li><h3>Call us</h3><p>Tell us your car’s make, model and where it is. You get a fixed price and an arrival time before we set off.</p></li>
           <li><h3>We come to you</h3><p>The nearest technician drives to your home, work, car park or roadside. No tow truck.</p></li>
           <li><h3>Test and fit</h3><p>We test your battery and charging system first, then fit the right battery and keep your settings.</p></li>
@@ -80,17 +64,47 @@
       </div>
     </section>
 
-    <section class="warranty" aria-labelledby="warranty-title">
-      <div class="wrap warranty-grid">
+    <section class="block" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <h2 id="reviews-title">Rated 5.0 from 95+ Google reviews</h2>
+        <ul class="reviews">
+          <li><blockquote>“The technician arrived in under an hour at 8 pm, and the battery came with a 2-year warranty.”</blockquote><p>Christian K.</p></li>
+          <li><blockquote>“The technician arrived within the hour, kept the radio memory, and made the replacement easy.”</blockquote><p>Jack J.</p></li>
+          <li><blockquote>“The technician arrived within 20 minutes and was professional and polite.”</blockquote><p>Futu F.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block block-alt" aria-labelledby="warranty-title">
+      <div class="wrap two-col">
         <div>
           <h2 id="warranty-title">Warranty</h2>
-          <p class="section-note">Covers manufacturing defects. Batteries from Aokly Group, SuperCharge and Lithovolt.</p>
+          <p class="lead">Covers manufacturing defects. We fit batteries from Aokly Group, SuperCharge and Lithovolt: standard, EFB and AGM.</p>
+          <dl class="table-list">
+            <div><dt>Private vehicles</dt><dd>24 months</dd></div>
+            <div><dt>Commercial vehicles</dt><dd>12 months</dd></div>
+            <div><dt>Taxi and rideshare</dt><dd>12 months</dd></div>
+          </dl>
         </div>
-        <dl class="warranty-list">
-          <div><dt>Private vehicles</dt><dd>24 months</dd></div>
-          <div><dt>Commercial vehicles</dt><dd>12 months</dd></div>
-          <div><dt>Taxi and rideshare</dt><dd>12 months</dd></div>
-        </dl>
+        <div>
+          <h2>Where we come to</h2>
+          <p class="lead">195+ suburbs across five areas. Call and we’ll confirm your suburb.</p>
+          <ul class="areas">
+            <li>Brisbane</li>
+            <li>Gold Coast</li>
+            <li>Logan</li>
+            <li>Ipswich</li>
+            <li>Redlands</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="wrap">
+        <p class="kicker">Stuck right now?</p>
+        <a class="phone phone-sm" href="tel:+61422771992" aria-label="Call 0422 771 992">0422 771 992</a>
+        <p class="hero-sub">Answered 24 hours a day, 7 days a week, including public holidays.</p>
       </div>
     </section>
   </main>
@@ -98,13 +112,10 @@
   <footer class="foot">
     <div class="wrap foot-grid">
       <div>
-        <p class="brand">New Car Battery</p>
-        <p>Mobile service only, no walk-in shopfront.<br>Office: Level 1, 888 Brunswick Street, New Farm QLD 4005</p>
+        <p class="foot-name">New Car Battery</p>
+        <p>Mobile service only, no walk-in shopfront.</p>
+        <p>Office: Level 1, 888 Brunswick Street, New Farm QLD 4005</p>
         <p class="abn">ABN 54 626 382 750</p>
-      </div>
-      <div>
-        <p>Open 24 hours, 7 days,<br>including public holidays</p>
-        <p>Brisbane, Gold Coast, Logan, Ipswich and Redlands</p>
       </div>
       <div class="foot-contact">
         <a href="tel:+61422771992">0422 771 992</a>
@@ -112,6 +123,10 @@
       </div>
     </div>
   </footer>
+
+  <div class="callbar">
+    <a class="btn btn-red" href="tel:+61422771992">Call 0422 771 992</a>
+  </div>
 
   <script src="app.js"></script>
 </body>
