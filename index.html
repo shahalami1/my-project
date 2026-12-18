@@ -1,22 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>New Car Battery — batteries fitted today</title>
-  <meta name="description" content="Find the battery that fits your car, see the price, and book a fitting. Old battery recycled free.">
+  <title>New Car Battery — mobile car battery replacement, Brisbane &amp; Gold Coast</title>
+  <meta name="description" content="24/7 mobile car battery replacement in Brisbane, Gold Coast, Logan, Ipswich and Redlands. We come to you, from $199 fitted, no call-out fee. 0422 771 992.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#finder">Skip to battery finder</a>
+  <a class="skip" href="#finder">Skip to prices</a>
 
   <header class="bar">
     <div class="wrap bar-inner">
       <p class="brand">New Car Battery</p>
-      <a class="bar-phone" href="tel:+15550100123">(555) 010-0123</a>
+      <p class="bar-right"><span class="bar-hours">Open 24/7</span><a class="bar-phone" href="tel:+61422771992">0422 771 992</a></p>
     </div>
   </header>
 
@@ -24,13 +24,14 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1>Car won’t start? We fit a new battery today.</h1>
-          <p class="lede">Tell us your car and we’ll show you the battery that fits and what it costs. The price includes fitting and recycling your old one.</p>
+          <h1>Flat battery? We come to you, day or night.</h1>
+          <p class="lede">We test your battery at home, at work or on the roadside, and fit a new one on the spot. Brisbane, Gold Coast, Logan, Ipswich and the Redlands.</p>
           <ul class="facts">
-            <li>Free battery and charging test</li>
-            <li>Fitted in about 20 minutes</li>
-            <li>Up to 4-year warranty</li>
+            <li>Typically with you in 30–60 minutes</li>
+            <li>No call-out fee, pay after it’s fitted</li>
+            <li>24-month warranty on private cars</li>
           </ul>
+          <p class="rating">Rated 5.0 from 95+ Google reviews</p>
         </div>
 
         <div class="battery" id="finder">
@@ -39,12 +40,10 @@
             <span class="terminal neg">−</span>
           </div>
           <div class="casing">
-            <form class="finder" aria-labelledby="finder-title" onsubmit="return false">
-              <h2 id="finder-title">Find your battery</h2>
-              <label>Make<select id="make"></select></label>
-              <label>Model<select id="model"></select></label>
-              <label>Year<select id="year"></select></label>
-            </form>
+            <fieldset class="finder">
+              <legend>What do you drive?</legend>
+              <div id="choices" class="choices"></div>
+            </fieldset>
             <div id="result" class="result" aria-live="polite"></div>
           </div>
         </div>
@@ -54,26 +53,42 @@
     <section class="prices" aria-labelledby="prices-title">
       <div class="wrap">
         <h2 id="prices-title">Prices</h2>
-        <p class="section-note">Every price includes fitting, a system check, and recycling your old battery.</p>
+        <p class="section-note">Fitted at your location. Every price includes a battery and charging-system test, fitting, and taking your old battery away for recycling. Not sure which you need? Call with your make, model and year and we’ll tell you the exact battery and price before we come.</p>
         <div class="table-scroll">
           <table>
             <thead>
-              <tr><th scope="col">Group size</th><th scope="col">Type</th><th scope="col">Cold cranking amps</th><th scope="col">Warranty</th><th scope="col" class="num">Fitted price</th></tr>
+              <tr><th scope="col">Battery</th><th scope="col">For</th><th scope="col" class="num">Fitted, from</th></tr>
             </thead>
             <tbody id="price-rows"></tbody>
           </table>
         </div>
+        <p class="fine">No call-out fee for battery replacements. If testing shows the battery isn’t the problem and you decide not to go ahead, a $150 call-out charge applies. Pay by cash, debit or credit card.</p>
       </div>
     </section>
 
     <section class="steps" aria-labelledby="steps-title">
       <div class="wrap">
-        <h2 id="steps-title">How fitting works</h2>
+        <h2 id="steps-title">How it works</h2>
         <ol class="step-list">
-          <li><h3>Call or drop in</h3><p>Tell us your car. No appointment needed on weekdays.</p></li>
-          <li><h3>We test first</h3><p>Sometimes it’s the alternator, not the battery. We check before you pay for anything.</p></li>
-          <li><h3>Fit and recycle</h3><p>We fit the new battery, reset your car’s settings, and take the old one away.</p></li>
+          <li><h3>Call us</h3><p>Tell us your car’s make, model and where it is. You get a fixed price and an arrival time before we set off.</p></li>
+          <li><h3>We come to you</h3><p>The nearest technician drives to your home, work, car park or roadside. No tow truck.</p></li>
+          <li><h3>Test and fit</h3><p>We test your battery and charging system first, then fit the right battery and keep your settings.</p></li>
+          <li><h3>Pay once it’s done</h3><p>You pay after the new battery is fitted and tested. We take the old one away.</p></li>
         </ol>
+      </div>
+    </section>
+
+    <section class="warranty" aria-labelledby="warranty-title">
+      <div class="wrap warranty-grid">
+        <div>
+          <h2 id="warranty-title">Warranty</h2>
+          <p class="section-note">Covers manufacturing defects. Batteries from Aokly Group, SuperCharge and Lithovolt.</p>
+        </div>
+        <dl class="warranty-list">
+          <div><dt>Private vehicles</dt><dd>24 months</dd></div>
+          <div><dt>Commercial vehicles</dt><dd>12 months</dd></div>
+          <div><dt>Taxi and rideshare</dt><dd>12 months</dd></div>
+        </dl>
       </div>
     </section>
   </main>
@@ -82,13 +97,16 @@
     <div class="wrap foot-grid">
       <div>
         <p class="brand">New Car Battery</p>
-        <p>123 Main Street, Your Town</p>
+        <p>Mobile service only, no walk-in shopfront.<br>Office: Level 1, 888 Brunswick Street, New Farm QLD 4005</p>
+        <p class="abn">ABN 54 626 382 750</p>
       </div>
       <div>
-        <p>Mon–Fri 8am–6pm<br>Sat 9am–2pm</p>
+        <p>Open 24 hours, 7 days,<br>including public holidays</p>
+        <p>Brisbane, Gold Coast, Logan, Ipswich and Redlands</p>
       </div>
-      <div>
-        <a href="tel:+15550100123">(555) 010-0123</a>
+      <div class="foot-contact">
+        <a href="tel:+61422771992">0422 771 992</a>
+        <a href="mailto:info@newcarbattery.com.au">info@newcarbattery.com.au</a>
       </div>
     </div>
   </footer>
